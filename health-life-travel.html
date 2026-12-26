@@ -47,4 +47,57 @@ main{max-width:1200px;margin:20px auto;padding:0 16px}
 .lead{font-size:19px;color:var(--muted)}
 footer{background:#111;color:#bbb;margin-top:40px;padding:28px 16px;text-align:center;font-size:14px}
 footer a{margin:0 10px;color:#fff;white-space:nowrap;line-height:2}
-</style></head><body><header><div class="bar"><a class="logo" href="index.html">RiseClaim</a><a href="index.html">Home</a><a href="claims.html">Claims</a><a href="home.html">Home &amp; Renters</a><a href="auto.html">Auto</a><a href="health-life-travel.html">Health &amp; More</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></header><main><h1>Health, life and travel</h1><p class="lead">Each of these claim types has its own deadlines and proof requirements. The guides here cover handling health claims for a family member in hospital, finding a life insurance policy after a death, and sorting out a lost bag on a trip booked across more than one airline.</p><div class="grid"><div class="card"><a href="claim-for-hospitalized-parent.html"><div class="img" style="background:linear-gradient(135deg,#7c3aed,#c4b5fd)">🏥<span class="tag">Health &amp; More</span></div><div class="tx"><h3>Handling Insurance Claims for a Hospitalized Parent</h3><p>Get permission, track the bills and keep appeal dates while your parent recovers.</p><div class="meta">Published December 26, 2026</div></div></a></div><div class="card"><a href="find-life-insurance-policy-after-death.html"><div class="img" style="background:linear-gradient(135deg,#1d4ed8,#60a5fa)">📜<span class="tag">Health &amp; More</span></div><div class="tx"><h3>How to Find a Life Insurance Policy After a Family Member Dies</h3><p>Search papers, employers and official tools without paying a finder.</p><div class="meta">Published December 26, 2026</div></div></a></div><div class="card"><a href="lost-bag-connecting-flights.html"><div class="img" style="background:linear-gradient(135deg,#be123c,#fda4af)">🧳<span class="tag">Health &amp; More</span></div><div class="tx"><h3>Lost Bag on a Two-Airline Trip: Who to Claim With</h3><p>File at the right desk, meet written deadlines and coordinate travel insurance.</p><div class="meta">Published December 26, 2026</div></div></a></div></div><p class="note">Educational content only. Not insurance, legal or claims-handling advice. Read the <a href="editorial-policy.html">editorial policy</a> to see how these guides are written.</p></main><footer><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-policy.html">Editorial Policy</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a><p>© 2026 RiseClaim. General information only, not insurance, legal or claims-handling advice.</p></footer></body></html>
+
+/* ---- v2 improvements ---- */
+header.site{position:sticky;top:0;z-index:20}
+.bar{height:auto;min-height:56px;flex-wrap:wrap;overflow:visible;padding:8px 16px;gap:4px 20px}
+.logo{display:flex;align-items:center;gap:8px;font-size:19px}
+.mainnav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.6);color:#fff;font:600 15px "Source Sans 3",system-ui,sans-serif;padding:6px 14px;border-radius:4px;cursor:pointer;margin-left:auto}
+@media(max-width:860px){
+  .menu-btn{display:block}
+  .mainnav{display:none;flex-direction:column;align-items:stretch;width:100%;gap:0;padding-bottom:6px}
+  .mainnav.open{display:flex}
+  .mainnav a{padding:12px 2px;border-top:1px solid rgba(255,255,255,.25);font-size:17px}
+}
+.img svg{display:block}
+.img[aria-hidden]{position:relative}
+.full p a,.full li a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.full p a:hover{text-decoration-thickness:2px}
+.byline{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14px;color:var(--muted);margin:8px 0 14px}
+.share{margin-left:auto;background:none;border:1px solid var(--line);color:var(--text);font:600 13px "Source Sans 3",system-ui,sans-serif;padding:5px 12px;border-radius:4px;cursor:pointer}
+.toc{border:1px solid var(--line);background:var(--bg);padding:14px 18px;margin:18px 0 24px;border-radius:4px}
+.toc-t{margin:0 0 6px;font-weight:700;font-size:15px}
+.toc ol{margin:0;padding-left:20px;font-size:15px}
+.toc li{margin:3px 0}
+.toc a{color:var(--accent);font-weight:600}
+.sources{margin-top:32px;padding-top:16px;border-top:2px solid var(--line)}
+.sources h2{font-size:19px;margin:0 0 8px}
+.sources ul{padding-left:20px;margin:0;font-size:15px}
+.sources li{margin-bottom:6px}
+.sources span{color:var(--muted);font-size:13px}
+[hidden]{display:none!important}
+.search{width:100%;max-width:560px;font:17px "Source Sans 3",system-ui,sans-serif;padding:12px 14px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:4px;margin:18px 0 0}
+.search:focus{outline:3px solid var(--accent);outline-offset:1px}
+.intro h1{font-size:36px;line-height:1.15;margin:8px 0 6px}
+.sec2{font-size:20px;margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);position:relative}
+.sec2::after{content:"";position:absolute;left:0;bottom:-2px;width:60px;height:2px;background:var(--accent)}
+.feature{display:grid;grid-template-columns:1.15fr 1fr;background:var(--card);margin-top:24px;text-decoration:none}
+.feature .img{height:100%;min-height:240px;margin:0}
+.feature .fbody{padding:24px 26px;display:flex;flex-direction:column;gap:8px;justify-content:center}
+.feature h2{font-size:26px;line-height:1.2;margin:0}
+.feature p{margin:0;color:var(--muted)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.starts{list-style:none;padding:0;margin:0;background:var(--card)}
+.starts li{border-bottom:1px solid var(--line)}
+.starts a{display:flex;gap:14px;padding:14px 16px;align-items:baseline}
+.starts b{color:var(--accent);min-width:24px}
+.starts a:hover span{text-decoration:underline}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.cat{background:var(--card);padding:18px;border-top:4px solid var(--accent);display:block}
+.cat strong{display:block;font-size:17px;margin-bottom:4px}
+.cat span{font-size:14px;color:var(--muted)}
+.cat:hover strong{text-decoration:underline}
+.empty{color:var(--muted);margin:14px 0}
+@media(max-width:760px){.feature{grid-template-columns:1fr}.intro h1{font-size:28px}}
+</style></head><body><header class="site"><div class="bar"><a class="logo" href="index.html"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M6 13l4 4 8-9" stroke="#c83c00" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>RiseClaim</span></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">Menu</button><nav id="mnav" class="mainnav" aria-label="Main"><a href="index.html">Home</a><a href="claims.html">Claims</a><a href="home.html">Home &amp; Renters</a><a href="auto.html">Auto</a><a href="health-life-travel.html">Health &amp; More</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header><main><h1>Health, life and travel</h1><p class="lead">Each of these claim types has its own deadlines and proof requirements. The guides here cover handling health claims for a family member in hospital, finding a life insurance policy after a death, and sorting out a lost bag on a trip booked across more than one airline.</p><div class="grid"><div class="card"><a href="claim-for-hospitalized-parent.html"><div class="img" style="background:linear-gradient(135deg,#7c3aed,#c4b5fd)"><svg viewBox="0 0 120 120" width="84" height="84" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 98S24 76 24 50a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z"/><path d="M60 50v20M50 60h20"/></svg><span class="tag">Health &amp; More</span></div><div class="tx"><h3>Handling Insurance Claims for a Hospitalized Parent</h3><p>Get permission, track the bills and keep appeal dates while your parent recovers.</p><div class="meta">Published December 26, 2026</div></div></a></div><div class="card"><a href="find-life-insurance-policy-after-death.html"><div class="img" style="background:linear-gradient(135deg,#1d4ed8,#60a5fa)"><svg viewBox="0 0 120 120" width="84" height="84" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 98S24 76 24 50a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z"/><path d="M60 50v20M50 60h20"/></svg><span class="tag">Health &amp; More</span></div><div class="tx"><h3>How to Find a Life Insurance Policy After a Family Member Dies</h3><p>Search papers, employers and official tools without paying a finder.</p><div class="meta">Published December 26, 2026</div></div></a></div><div class="card"><a href="lost-bag-connecting-flights.html"><div class="img" style="background:linear-gradient(135deg,#be123c,#fda4af)"><svg viewBox="0 0 120 120" width="84" height="84" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 98S24 76 24 50a18 18 0 0 1 36-6 18 18 0 0 1 36 6c0 26-36 48-36 48z"/><path d="M60 50v20M50 60h20"/></svg><span class="tag">Health &amp; More</span></div><div class="tx"><h3>Lost Bag on a Two-Airline Trip: Who to Claim With</h3><p>File at the right desk, meet written deadlines and coordinate travel insurance.</p><div class="meta">Published December 26, 2026</div></div></a></div></div><p class="note">Educational content only. Not insurance, legal or claims-handling advice. Read the <a href="editorial-policy.html">editorial policy</a> to see how these guides are written.</p></main><footer><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-policy.html">Editorial Policy</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a><p>© 2026 RiseClaim. General information only, not insurance, legal or claims-handling advice.</p></footer><script>document.querySelectorAll(".menu-btn").forEach(function(b){b.addEventListener("click",function(){var n=document.getElementById("mnav");var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o)})});</script></body></html>
