@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://www.riseclaim.click/sitemap.xml
+Sitemap: https://riseclaim.click/sitemap.xml
